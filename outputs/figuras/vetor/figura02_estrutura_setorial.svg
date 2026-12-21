@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="449.367446pt" height="310.896pt" viewBox="0 0 449.367446 310.896" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T17:56:10.121500</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 310.896 
+L 449.367446 310.896 
+L 449.367446 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 168.578526 236.857263 
+C 196.436577 236.857263 223.157384 225.789142 242.856 206.090526 
+C 262.554616 186.39191 273.622737 159.671103 273.622737 131.813053 
+C 273.622737 103.955002 262.554616 77.234195 242.856 57.535579 
+C 223.157384 37.836963 196.436577 26.768842 168.578526 26.768842 
+C 140.720476 26.768842 113.999669 37.836963 94.301053 57.535579 
+C 74.602436 77.234195 63.534316 103.955002 63.534316 131.813053 
+C 63.534316 159.671103 74.602436 186.39191 94.301053 206.090526 
+C 113.999669 225.789142 140.720476 236.857263 168.578526 236.857263 
+z
+" clip-path="url(#p7ac9fd9265)" style="fill: #f4f6f9; stroke: #b8c4d2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 168.578526 197.465684 
+C 185.989808 197.465684 202.690312 190.548109 215.001947 178.236474 
+C 227.313582 165.924838 234.231158 149.224334 234.231158 131.813053 
+C 234.231158 114.401771 227.313582 97.701267 215.001947 85.389632 
+C 202.690312 73.077996 185.989808 66.160421 168.578526 66.160421 
+C 151.167245 66.160421 134.46674 73.077996 122.155105 85.389632 
+C 109.84347 97.701267 102.925895 114.401771 102.925895 131.813053 
+C 102.925895 149.224334 109.84347 165.924838 122.155105 178.236474 
+C 134.46674 190.548109 151.167245 197.465684 168.578526 197.465684 
+L 168.578526 197.465684 
+z
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke-dasharray: 2.4,2.4; stroke-dashoffset: 0; stroke: #c9d3de; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 67.11361 159.000495 
+C 71.885648 176.809982 81.263604 193.053077 94.301053 206.090526 
+C 107.338502 219.127975 123.581597 228.505931 141.391084 233.277968 
+L 168.578526 131.813053 
+z
+" clip-path="url(#p7ac9fd9265)" style="fill: #9db7ce; opacity: 0.85"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.578526 160.700211 
+C 176.23949 160.700211 183.587712 157.656477 189.004832 152.239358 
+C 194.421951 146.822238 197.465684 139.474016 197.465684 131.813053 
+C 197.465684 124.152089 194.421951 116.803867 189.004832 111.386747 
+C 183.587712 105.969628 176.23949 102.925895 168.578526 102.925895 
+C 160.917562 102.925895 153.569341 105.969628 148.152221 111.386747 
+C 142.735102 116.803867 139.691368 124.152089 139.691368 131.813053 
+C 139.691368 139.474016 142.735102 146.822238 148.152221 152.239358 
+C 153.569341 157.656477 160.917562 160.700211 168.578526 160.700211 
+z
+" clip-path="url(#p7ac9fd9265)" style="fill: #d9e2ec"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 141.987757 143.100164 
+L 75.510835 171.317944 
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke: #1f4e79; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 147.111184 151.142334 
+L 93.44283 199.465538 
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke: #1f4e79; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 155.464031 157.551699 
+L 122.677793 221.898314 
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke: #1f4e79; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 193.595539 146.256632 
+L 270.920851 190.900421 
+L 293.663589 204.030947 
+L 316.406328 217.161474 
+L 339.500898 238.170316 
+L 357.695089 260.492211 
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke: #7030a0; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 293.663589 204.030947 
+L 252.929764 252.279104 
+L 191.379446 261.123494 
+L 150.793809 232.675197 
+" clip-path="url(#p7ac9fd9265)" style="fill: none; stroke-dasharray: 6.4,3.2; stroke-dashoffset: 0; stroke: #7030a0; stroke-width: 1.6"/>
+   </g>
+   <g id="line2d_6"/>
+   <g id="line2d_7"/>
+   <g id="line2d_8"/>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(156.072745 129.244449)">centro</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(151.820948 139.039859)">principal</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'Liberation Sans'; fill: #1f4e79" transform="translate(8.386105 248.396679)">setor de concentração</text>
+    <text style="font-size: 8.8px; font-family: 'Liberation Sans'; fill: #1f4e79" transform="translate(8.386105 257.986961)">das camadas de alta renda,</text>
+    <text style="font-size: 8.8px; font-family: 'Liberation Sans'; fill: #1f4e79" transform="translate(8.386105 267.564695)">com a expansão recente</text>
+    <text style="font-size: 8.8px; font-family: 'Liberation Sans'; fill: #1f4e79" transform="translate(8.386105 277.142429)">da rede sobre trilhos</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; fill: #5f5f5f" transform="translate(32.021053 35.356169)">Município de</text>
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; fill: #5f5f5f" transform="translate(32.021053 45.151579)">São Paulo</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 21.516632 32.647766 
+Q 21.516632 22.829629 21.516632 14.017723 
+" style="fill: none; stroke: #5f5f5f; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 19.416632 18.217723 
+L 21.516632 14.017723 
+L 23.616632 18.217723 
+z
+" style="fill: #5f5f5f; stroke: #5f5f5f; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start; fill: #5f5f5f" x="25.455789" y="20.203579" transform="rotate(-0 25.455789 20.203579)">N</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #5f5f5f" x="402.301895" y="299.883789" transform="rotate(-0 402.301895 299.883789)">esquema interpretativo, sem escala</text>
+   </g>
+   <g id="line2d_9">
+    <defs>
+     <path id="m68d89c81d1" d="M 0 3.75 
+C 0.994512 3.75 1.948425 3.354876 2.65165 2.65165 
+C 3.354876 1.948425 3.75 0.994512 3.75 0 
+C 3.75 -0.994512 3.354876 -1.948425 2.65165 -2.65165 
+C 1.948425 -3.354876 0.994512 -3.75 0 -3.75 
+C -0.994512 -3.75 -1.948425 -3.354876 -2.65165 -2.65165 
+C -3.354876 -1.948425 -3.75 -0.994512 -3.75 0 
+C -3.75 0.994512 -3.354876 1.948425 -2.65165 2.65165 
+C -1.948425 3.354876 -0.994512 3.75 0 3.75 
+z
+" style="stroke: #ffffff"/>
+    </defs>
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="270.920851" y="190.900421" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="293.663589" y="204.030947" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="316.406328" y="217.161474" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="339.500898" y="238.170316" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="357.695089" y="260.492211" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="252.929764" y="252.279104" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <g clip-path="url(#p7ac9fd9265)">
+     <use xlink:href="#m68d89c81d1" x="191.379446" y="261.123494" style="fill: #7030a0; stroke: #ffffff"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_16">
+     <path d="M 190.661171 17.080375 
+L 199.461171 17.080375 
+L 208.261171 17.080375 
+" style="fill: none; stroke: #7030a0; stroke-width: 1.8; stroke-linecap: square"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: start" x="215.301171" y="20.160375" transform="rotate(-0 215.301171 20.160375)">ferrovia histórica (Linha 10-Turquesa)</text>
+    </g>
+    <g id="line2d_17">
+     <path d="M 190.661171 29.738969 
+L 199.461171 29.738969 
+L 208.261171 29.738969 
+" style="fill: none; stroke-dasharray: 6.4,3.2; stroke-dashoffset: 0; stroke: #7030a0; stroke-width: 1.6"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: start" x="215.301171" y="32.818969" transform="rotate(-0 215.301171 32.818969)">corredor metropolitano de ônibus (Corredor ABD)</text>
+    </g>
+    <g id="line2d_18">
+     <path d="M 190.661171 42.397562 
+L 199.461171 42.397562 
+L 208.261171 42.397562 
+" style="fill: none; stroke: #1f4e79; stroke-width: 2.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: start" x="215.301171" y="45.477562" transform="rotate(-0 215.301171 45.477562)">eixos de expansão recente da rede sobre trilhos</text>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="277.486114" y="185.648211" transform="rotate(-0 277.486114 185.648211)">São Caetano do Sul</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="300.228852" y="198.778737" transform="rotate(-0 300.228852 198.778737)">Santo André</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="322.971591" y="211.909263" transform="rotate(-0 322.971591 211.909263)">Mauá</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="346.066161" y="232.918105" transform="rotate(-0 346.066161 232.918105)">Ribeirão Pires</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="364.260352" y="255.24" transform="rotate(-0 364.260352 255.24)">Rio Grande da Serra</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="259.495027" y="264.096578" transform="rotate(-0 259.495027 264.096578)">São Bernardo do Campo</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start" x="197.944709" y="272.940967" transform="rotate(-0 197.944709 272.940967)">Diadema</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7ac9fd9265">
+   <rect x="5.76" y="5.76" width="409.672421" height="299.376"/>
+  </clipPath>
+ </defs>
+</svg>

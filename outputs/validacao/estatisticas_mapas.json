@@ -1,0 +1,114 @@
+{
+ "mapa02_setores_por_fase": {
+  "Piloto e 1ª expansão (2022)": {
+   "centro": 81.8,
+   "sul": 15.7,
+   "leste": 1.9,
+   "oeste": 0.6
+  },
+  "2ª expansão (set. a dez. 2023)": {
+   "centro": 65.2,
+   "leste": 30.2,
+   "sul": 4.7
+  },
+  "3ª expansão (mar. a jul. 2024)": {
+   "leste": 35.1,
+   "centro": 35.1,
+   "sul": 20.8,
+   "oeste": 5.8,
+   "norte": 3.2
+  },
+  "4ª expansão (set. e out. 2024)": {
+   "sul": 68.3,
+   "centro": 19.1,
+   "oeste": 12.7
+  }
+ },
+ "mapa03_corredores": {
+  "Lions (São Bernardo do Campo)": {
+   "obitos_2019_2026_100m": 12,
+   "sinistros_moto_2019_2026_100m": 410
+  },
+  "Prestes Maia (Santo André)": {
+   "obitos_2019_2026_100m": 10,
+   "sinistros_moto_2019_2026_100m": 362
+  }
+ },
+ "mapa05": {
+  "criticos": 119,
+  "criticos_sem_fa": 71,
+  "sem_fa_por_setor": {
+   "ABC": 19,
+   "sul": 18,
+   "oeste": 16,
+   "leste": 8,
+   "centro": 7,
+   "norte": 3
+  },
+  "sem_fa_na_ampliacao": 26,
+  "obitos_em_criticos_sem_fa": 427,
+  "densidade_max_p995": 8.66,
+  "ampliacao_setor": "oeste",
+  "ampliacao_municipio": [
+   "São Paulo"
+  ]
+ },
+ "mapa06": {
+  "ampliacao_obitos": 450,
+  "ampliacao_obitos_250m_favela": 227,
+  "ampliacao_obitos_100m_fa": 62,
+  "ampliacao_setor": "sul",
+  "ampliacao_municipio": [
+   "São Paulo"
+  ]
+ },
+ "mapa05_quebras": [
+  0.15,
+  0.5,
+  1.5,
+  3.0,
+  8.66
+ ],
+ "mapa08": {
+  "rmsp": 4.26,
+  "capital": 3.79,
+  "abc": 3.92,
+  "demais": 5.26,
+  "abc_municipios": {
+   "Diadema": 2.45,
+   "Mauá": 2.88,
+   "Ribeirão Pires": 6.88,
+   "Rio Grande da Serra": 2.32,
+   "Santo André": 3.64,
+   "São Bernardo do Campo": 5.74,
+   "São Caetano do Sul": 1.64
+  },
+  "maiores": {
+   "São Lourenço da Serra": 12.2,
+   "Cajamar": 9.31,
+   "Salesópolis": 8.95,
+   "Franco da Rocha": 8.47,
+   "Biritiba Mirim": 8.15
+  },
+  "menores": {
+   "São Caetano do Sul": 1.64,
+   "Vargem Grande Paulista": 2.24,
+   "Jandira": 2.3,
+   "Rio Grande da Serra": 2.32,
+   "Francisco Morato": 2.4
+  },
+  "spearman_taxa_ear": [
+   -0.088,
+   0.596
+  ],
+  "spearman_taxa_renda": [
+   -0.126,
+   0.446
+  ],
+  "spearman_taxa_frota_pct": [
+   -0.056,
+   0.735
+  ],
+  "obitos_22_25_rmsp": 3609
+ }
+}
