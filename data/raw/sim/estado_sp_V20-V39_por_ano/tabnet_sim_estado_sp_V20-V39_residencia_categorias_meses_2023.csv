@@ -1,0 +1,26 @@
+ Óbitos por Causas Externas - São Paulo
+Óbitos p/Residênc por Categoria CID10 e Mês do Óbito
+Categoria CID10: V20   Motociclista traum colis pedestre animal, V21   Motociclista traum colis veic pedal, V22   Motocicl traum colis veic motor 2 3 rodas, V23   Motocicl traum colis automov pickup caminhon, V24   Motocicl traum colis veic transp pesado onib, V25   Motociclista traum colis trem veic ferrov, V26   Motocicl traum colis outr veic nao-motoriz, V27   Motocicl traum colis objeto fixo parado, V28   Motociclista traum acid transp s/colis, V29   Motociclista traum outr acid transp e NE, V30   Ocup tricicl mot traum colis pedestre animal, V31   Ocup tricicl motoriz traum colis veic pedal, V32   Ocup tric mot traum col out veic mot 2 3 rod, V33   Ocup tric mot traum col auto pickup caminhon, V34   Ocup tric mot traum col veic transp pes onib, V35   Ocup tricic mot traum colis trem veic ferrov, V36   Ocup tric mot traum colis outr veic n-motor, V37   Ocup tricic mot traum colis obj fixo parado, V38   Ocup tricic motor traum acid transp s/colis, V39   Ocup tricicl mot traum outr acid transp e NE
+Período:2023
+"Categoria CID10";"Janeiro";"Fevereiro";"Marco";"Abril";"Maio";"Junho";"Julho";"Agosto";"Setembro";"Outubro";"Novembro";"Dezembro";"Total"
+"V20   Motociclista traum colis pedestre animal";-;1;4;4;4;2;3;3;4;3;3;1;32
+"V21   Motociclista traum colis veic pedal";-;1;2;1;1;2;2;2;1;-;-;-;12
+"V22   Motocicl traum colis veic motor 2 3 rodas";5;4;6;7;2;3;11;7;6;7;7;3;68
+"V23   Motocicl traum colis automov pickup caminhon";20;28;29;38;29;32;41;27;33;42;32;40;391
+"V24   Motocicl traum colis veic transp pesado onib";21;14;16;19;16;21;26;24;26;21;27;27;258
+"V25   Motociclista traum colis trem veic ferrov";1;-;-;1;-;-;-;-;-;-;-;-;2
+"V26   Motocicl traum colis outr veic nao-motoriz";-;-;1;-;-;-;-;-;1;-;-;-;2
+"V27   Motocicl traum colis objeto fixo parado";16;19;23;20;17;20;18;20;28;18;20;32;251
+"V28   Motociclista traum acid transp s/colis";8;12;9;17;13;17;5;9;12;9;11;16;138
+"V29   Motociclista traum outr acid transp e NE";37;40;37;41;43;51;44;45;59;61;42;65;565
+"V34   Ocup tric mot traum col veic transp pes onib";1;-;-;-;-;-;-;-;-;-;-;-;1
+"V38   Ocup tricic motor traum acid transp s/colis";-;-;-;-;-;-;1;-;1;-;-;-;2
+"V39   Ocup tricicl mot traum outr acid transp e NE";-;-;1;-;-;-;-;-;-;-;-;-;1
+"Total";109;119;128;148;125;148;151;137;171;161;142;184;1723
+ Fonte: MS/SVSA/CGIAE - Sistema de Informações sobre Mortalidade - SIM
+ Consulte o site da Secretaria Estadual de Saúde para mais informações.
+ Notas:
+ 
+ Dados finais disponíveis até 2025 e extraídos em 12/11/2026.
+ Dados de 2026 - 2a prévia - data de extração 01/09/2026.
+ 
