@@ -1,0 +1,9 @@
+*.csv.gz binary
+*.xlsx binary
+*.pptx binary
+*.qgz binary
+*.tif binary
+*.shp binary
+*.dbf binary
+*.shx binary
+*.gpkg binary

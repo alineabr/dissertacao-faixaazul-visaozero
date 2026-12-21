@@ -1,0 +1,10 @@
+par;pearson;p_pearson;spearman;p_spearman;n
+renda 2022 x % motos;-0.489;0.2655;-0.3214;0.4821;7
+IVS 2010 x % motos;0.5321;0.2189;0.2857;0.5345;7
+renda 2022 x IVS 2010;-0.9831;0.0001;-0.9643;0.0005;7
+renda 2022 x % EAR;-0.8092;0.0275;-0.8929;0.0068;7
+IVS 2010 x % EAR;0.7777;0.0395;0.8571;0.0137;7
+IVS capital humano x % motos;0.7505;0.0519;0.6307;0.1289;7
+IVS infraestrutura x % motos;0.3741;0.4084;-0.3571;0.4316;7
+IVS renda e trabalho x % motos;0.3599;0.4278;0.1071;0.8192;7
+IVS capital humano x % EAR;0.8985;0.006;0.955;0.0008;7
